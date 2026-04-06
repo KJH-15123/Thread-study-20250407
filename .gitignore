@@ -1,0 +1,12 @@
+# Compiled class files
+bin/
+*.class
+
+# Eclipse metadata files
+.settings/
+.classpath
+.project
+
+# OS generated files
+Thumbs.db
+Desktop.ini
